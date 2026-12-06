@@ -166,6 +166,3 @@ footer.foot a { color:var(--muted); }
 :root.dark { color-scheme:dark; --ink:#d8d2c7; --bg:#221f1a; --card:#2c2822; --accent:#c99b62; --muted:#948c7d; --line:#3d3830; }
 :root.dark th, :root.dark code, :root.dark pre { background:#332e27; }
 :root.dark .hits { box-shadow:0 8px 28px rgba(0,0,0,.45); }
-
-.intro .system-title{margin:16px 0 6px;font-size:15.5px;font-weight:400;line-height:1.9;color:var(--accent)}
-.intro ol.system{margin:0;padding-left:1.3em;display:grid;gap:8px;font-size:15.5px;line-height:1.9;text-align:justify}
